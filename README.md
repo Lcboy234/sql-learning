@@ -1,10 +1,28 @@
 # SQL Learning
 
-My daily SQL practice log, written in SQL Server (SSMS).
+My SQL practice as I work towards a data analyst role. Written in SQL Server using SSMS.
 
 ## Progress
-- **Day 1:** SQL command types (DDL, DML, DQL) and database setup
-- **Day 2:** SELECT basics
+
+- [x] SQL basics: databases, tables and command types (DDL, DML, DQL)
+- [ ] SELECT queries: SELECT, WHERE, ORDER BY, GROUP BY, HAVING
+- [ ] Filtering data
+- [ ] Joins
+- [ ] Window functions
+- [ ] Final project: restaurant sales and stock analysis
 
 ## Files
-- `00_setup.sql` creates `MyDatabase` with sample `customers` and `orders` tables
+
+| File | What it covers |
+| --- | --- |
+| `00_setup.sql` | Creates `MyDatabase` with sample `customers` and `orders` tables |
+| `01_select_from.sql` | Choosing columns and tables with SELECT and FROM |
+
+## How to run it
+
+1. Run `00_setup.sql` in SSMS to create the database.
+2. Open any other file and run the queries.
+
+## Credit
+
+I'm following the [Data with Baraa](https://www.datawithbaraa.com) SQL course.
