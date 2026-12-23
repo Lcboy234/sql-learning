@@ -18,6 +18,7 @@ My SQL practice as I work towards a data analyst role. Written in SQL Server usi
 | `00_setup.sql` | Creates `MyDatabase` with sample `customers` and `orders` tables |
 | `01_select_from.sql` | Choosing columns and tables with SELECT and FROM |
 | `02_where.sql` | Filtering rows with WHERE |
+| `03_order_by.sql` | Sorting results with ORDER BY |
 
 ## How to run it
 
